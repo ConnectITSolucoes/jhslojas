@@ -1,0 +1,33 @@
+.block-empresas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 40px;
+
+  .empresa {
+    border: 2px solid transparent;
+    padding: 0 20px;
+    transition: .3s;
+
+    a:active,
+    a:link,
+    a:visited,
+    a:hover,
+    a:focus {
+      outline: none;
+    }
+
+    a:first-child img {
+      opacity: .6;
+      transition: .3s;
+      border: 2px solid transparent;
+
+      &:hover ,
+      &:focus {
+        border: 2px solid #e74e3e;
+        opacity: 1;
+      }
+    }
+
+  }
+}

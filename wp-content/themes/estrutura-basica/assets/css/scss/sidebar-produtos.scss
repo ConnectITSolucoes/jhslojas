@@ -1,0 +1,64 @@
+#main-sidebar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+
+  .sidecontainer {
+    display: flex;
+    margin-top: 50px;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+
+
+    ul, li {
+      list-style: none;
+      position: relative;
+    }
+
+    li.categoria-mae {
+      display: table;
+
+      a.active {
+        color: #e74e3e;
+      }
+    }
+
+    #lista-pai {
+      position: relative;
+      margin-top: 15px;
+
+      .child {
+        padding-left: 10px;
+        border-bottom: 2px dashed #eee;
+        display: none;
+      }
+
+      .drop {
+        position: absolute;
+        right: -51px;
+        top: 0;
+        cursor: pointer;
+        background: rgba(222, 222, 222, 0);
+        transform: rotate(0deg);
+        transition: .3s;
+
+        &:before {
+          content: '<';
+          padding: 10px;
+          transition: .3s;
+        }
+
+        &.active {
+          transform: rotate(-90deg);
+          color: #e74e3e;
+        }
+
+        &:hover:before {
+          color: #e74e3e;
+        }
+
+      }
+    }
+  }
+}

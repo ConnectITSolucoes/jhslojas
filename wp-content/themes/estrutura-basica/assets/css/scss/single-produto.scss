@@ -1,0 +1,153 @@
+.single-produto {
+
+    article {
+      margin-top: 86px;
+
+      .produtos-relacionados {
+
+        .produtos {
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          border-bottom: 2px solid #eeeeee;
+
+          .produto {
+            margin: 0 14px 34px;
+
+            .title {
+              font-size: 17px;
+              font-weight: 500;
+              margin-top: 8px;
+            }
+
+            .image {
+              background: #eeeeee;
+              position: relative;
+              padding: 9px;
+
+              img {
+                max-width: 100%;
+              }
+              &:hover .hover {
+                opacity: 1;
+              }
+
+              & .hover {
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                width: 100%;
+                opacity: 0;
+                transition: .3s;
+
+                .botao {
+                  text-align: center;
+                  background: #1c1c1c;
+                  padding: 10px;
+                  transition: .3s;
+                  margin-top: 4px;
+
+                  &:hover {
+                    background: #e74e3e;
+                  }
+
+                  a {
+                    font-size: 19px;
+                    color: #fff;
+                    padding: 10px;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+
+      .topo-produto {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+
+        .image {
+          background: #eee;
+          text-align: center;
+          padding: 20px 0;
+          
+          img {
+            max-width: 100%;
+          }
+        }
+
+        .informacoes {
+
+          .categorias {
+            margin: 20px 0;
+          }
+          
+          .acoes {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+
+            .adicionar {
+              border: 2px solid #000;
+              padding: 18px 59px;
+              color: #000;
+              transition: .3s;
+              
+              &:hover,
+              &:focus {
+                border-color: #e74e3e;
+                color: #e74e3e;
+              }
+            }
+
+            .add-item {
+              display: flex;
+              flex-wrap: nowrap;
+              justify-content: center;
+              border: 1px solid #eee;
+
+              .contador {
+                text-align: center;
+                width: 71px;
+                margin-top: 14px;
+                font-size: 24px;
+              }
+
+              .acionador {
+                border-left: 1px solid #eee;
+
+                .mais {
+                  border-bottom: 1px solid #eee;
+                }
+                
+                div {
+                  padding: 4px 8px;
+                  cursor: pointer;
+                  -webkit-user-select: none;
+                  -moz-user-select: none;
+                  -ms-user-select: none;
+                  user-select: none;
+                }
+              }
+            }
+          }
+
+          .resumo {
+            margin: 0 0 30px;
+          }
+
+          h1 {
+            margin: 10px 0 30px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 24px;
+            font-size: 37px;
+            font-weight: 500;
+          }
+        }
+      }
+
+    }
+
+}

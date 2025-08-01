@@ -1,0 +1,90 @@
+.page-id-51 {
+
+  .sucesso.aviso {
+    background: #bbefbb;
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid #62cc62;
+  }
+
+  .solicitar-orcamento {
+    background: #EEE;
+    text-align: center;
+    clear: both;
+    position: relative;
+    top: 18px;
+    margin: 50px 0 57px;
+
+    a {
+      display: inline-flex;
+      margin: 20px 0;
+    }
+  }
+
+  .table-carrinho {
+
+    tr {
+
+      td {
+        vertical-align: middle;
+        padding: 20px 10px;
+      }
+
+      &:first-child {
+        border-top: 1px solid #eee;
+        border-bottom: 1px solid #eee;
+
+        td {
+          padding: 20px 0;
+        }
+      }
+
+    }
+
+    .exclude {
+      font-size: 20px;
+      font-weight: 900;
+    }
+
+    .add-item {
+      display: inline-flex;
+      flex-wrap: nowrap;
+      justify-content: center;
+      border: 1px solid #eee;
+
+      .contador {
+        text-align: center;
+        width: 55px;
+        margin-top: 14px;
+        font-size: 24px;
+      }
+
+      .acionador {
+        border-left: 1px solid #eee;
+
+        .mais {
+          border-bottom: 1px solid #eee;
+        }
+
+        div {
+          padding: 4px 8px;
+          cursor: pointer;
+          -webkit-user-select: none;
+          -moz-user-select: none;
+          -ms-user-select: none;
+          user-select: none;
+        }
+      }
+    }
+
+    .image {
+      background: #eee;
+      padding: 12px;
+      display: inherit;
+
+      img {
+        max-width: 100%;
+      }
+    }
+  }
+}

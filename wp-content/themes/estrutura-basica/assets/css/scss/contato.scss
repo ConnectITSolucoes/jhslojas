@@ -1,0 +1,90 @@
+.page-id-9, .page-id-54 {
+
+
+  form {
+
+    .row div p:first-child {
+      font-size: 17px;
+      font-weight: 200;
+    }
+
+    input.form-control, textarea.form-control {
+      background: #eaeaea;
+      box-shadow: none;
+      border: 0px;
+      border-radius: 1px;
+      resize: none;
+    }
+
+    input.wpcf7-submit {
+      padding: 10px 15px;
+      text-align: center;
+      background: #e74e3e;
+      font-size: 17px;
+      font-weight: 500;
+      color: #fff;
+      border: 0;
+      box-shadow: 0 0 0 0 #000;
+      transition: .1s;
+
+      &:hover,
+      &:focus {
+        box-shadow: 1px 1px 12px -3px #000;
+      }
+    }
+  }
+
+  .side-contato {
+    display: flex;
+    flex-wrap: wrap;
+
+    .dados-contato {
+
+      .dado {
+        margin-bottom: 15px;
+        border-bottom: 1px solid #bdbdbd;
+        padding-bottom: 15px;
+        padding-left: 61px;
+        font-size: 13px;
+
+        .titulo {
+          color: #000;
+          margin-bottom: 10px;
+        }
+
+        &:nth-child(1) {
+          background: url(assets/images/i-pin.png) no-repeat left top;
+        }
+
+        &:nth-child(2) {
+          background: url(assets/images/i-tel.png) no-repeat left top;
+        }
+
+        &:nth-child(3) {
+          background: url(assets/images/i-email.png) no-repeat left top;
+        }
+      }
+    }
+
+    .trabalhe-conosco {
+      width: 100%;
+      padding: 10px 15px;
+      text-align: center;
+      background: #e74e3e;
+      font-size: 17px;
+      font-weight: 500;
+      color: #fff;
+      box-shadow: 0 0 0 0 #000;
+      transition: .1s;
+
+
+      &:hover,
+      &:focus {
+        color: #fff;
+        box-shadow: 1px 1px 12px -3px #000;
+      }
+
+    }
+  }
+
+}

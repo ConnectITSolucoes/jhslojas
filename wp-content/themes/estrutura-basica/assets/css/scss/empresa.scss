@@ -1,0 +1,25 @@
+.page-id-5 {
+
+  .missoes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+    .missao {
+      text-align: center;
+    }
+
+    h2 {
+      font-weight: 500;
+      font-size: 17px;
+    }
+
+    img {
+      max-width: 100%;
+    }
+
+    p {
+      text-align: center;
+    }
+  }
+}

@@ -1,0 +1,155 @@
+.page-id-7 {
+
+  #main-sidebar {
+
+    .busca-produto {
+      background: #f0f0f0;
+      border: 1px solid #d7d7d7;
+      padding: 0 1px 0 12px;
+      float: right;
+
+      input {
+        background: transparent;
+        border: 0;
+        padding: 12px 0;
+        width: 165px;
+
+        &:focus {
+          outline: -webkit-focus-ring-color auto 0;
+          outline-offset: 0;
+        }
+      }
+
+      button {
+        border: 0;
+        background: url(assets/images/lupa-busca.png) center no-repeat #e74e3e;
+        padding: 13px 20px;
+        position: relative;
+        left: 1px;
+        float: right;
+
+        &:focus {
+          outline: -webkit-focus-ring-color auto 0;
+          outline-offset: 0;
+        }
+      }
+
+    }
+  }
+
+  .filtro {
+    padding: 21px 0 41px;
+    border-top: 1px solid #d7d7d7;
+    border-bottom: 1px solid #d7d7d7;
+
+    #order {
+      background: white;
+      padding: 0 10px;
+      border: transparent;
+
+      &:focus {
+        outline: -webkit-focus-ring-color auto 0;
+        outline-offset: 0;
+      }
+    }
+  }
+
+  
+  #lista-produtos {
+    margin-bottom: 30px;
+
+    .pagination {
+      display: flex;
+      flex-wrap: nowrap;
+      justify-content: center;
+      margin-top: 25px;
+
+      .disabled {
+        display: none;
+      }
+
+      li {
+        display: inline-block;
+        padding: 0 2px;
+
+        a {
+          transition: .3s;
+          opacity: .4;
+
+          &:hover,
+          &:focus {
+            opacity: 1;
+            background: #e74e3e;
+          }
+        }
+
+        &.active{
+
+          a {
+            background: #e74e3e;
+            opacity: 1;
+          }
+        }
+
+      }
+    }
+
+    .produtos {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      border-bottom: 2px solid #eeeeee;
+    
+      .produto {
+        margin-bottom: 34px;
+        
+        .title {
+          font-size: 17px;
+          font-weight: 500;
+          margin-top: 8px;
+        }
+
+        .image  {
+          background: #eeeeee;
+          position: relative;
+          padding: 9px;
+
+          img{
+            max-width: 100%;
+          }
+          &:hover .hover {
+            opacity: 1;
+          }
+
+          & .hover {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            opacity: 0;
+            transition: .3s;
+
+            .botao {
+              text-align: center;
+              background: #1c1c1c;
+              padding: 10px;
+              transition: .3s;
+              margin-top: 4px;
+
+              &:hover {
+                background: #e74e3e;
+              }
+
+              a {
+                font-size: 19px;
+                color: #fff;
+                padding: 10px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+}
